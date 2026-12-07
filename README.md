@@ -47,7 +47,7 @@ Contact us at: [selfieglowcam@gmail.com](mailto:selfieglowcam@gmail.com)
 
 ## Download
 
-[Download on the App Store](#) - Coming Soon
+[Download on the App Store](https://apps.apple.com/app/id6739154544)
 
 ## Development
 
