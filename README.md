@@ -1,62 +1,15 @@
-# SelfieGlowCam
+# SelfieGlow: Ring Light Camera
 
-A professional 4K selfie camera app with studio-quality lighting effects and real-time beauty enhancements.
+Turn your iPhone or iPad screen into a ring light. Choose Pure White, Warm Cream or Ice Blue, adjust the brightness and save photos for free. There are no ads. You can also record one second for a looping Boomerang.
 
-## Features
+[Download on the App Store](https://apps.apple.com/app/id6739154544) · [Try the three lights](https://lemon-tea-ai.github.io/selfieglowcam/) · [Low-light selfie guide](low-light.html)
 
-- 📸 4K Ultra HD Selfie Camera
-- ✨ Professional Fill Light with 8 Color Presets
-- 🎨 Real-time Beauty Effects
-- 🎥 Multiple Capture Modes (Photo/Video/Boomerang)
-- 🔄 Front & Back Camera Support
-- ⚡️ High-Performance Metal Engine
+## Optional Pro tools
 
-## Light Presets
+A one-time Lifetime Access purchase unlocks 12 additional lights, custom colors, skin smoothing, 4K video on supported devices and two- or three-second Boomerang recordings. The app shows your local price. Existing Lifetime Access purchases still unlock Pro. If needed, use Restore on the Pro screen.
 
-Transform your selfies with our professional lighting presets:
-- Magic Purple
-- Ice Blue
-- Rose Pink
-- Pure White
-- Sun Yellow
-- Ocean Blue
-- Royal Indigo
-- Sunset Orange
+## Support and privacy
 
-## Privacy First
+SelfieGlow processes media on your device. Camera access enables capture, add-only Photos access lets you save, and video with audio uses the microphone.
 
-- All photo and video processing occurs locally on your device
-- No data collection or external server processing
-- Camera access used solely for core photography functions
-- Complete privacy of your content guaranteed
-
-## Pricing
-
-- Free version available with light ads
-- Remove ads for just $0.99 (one-time purchase)
-
-## Support
-
-Have questions or feedback? We'd love to hear from you!
-Contact us at: [selfieglowcam@gmail.com](mailto:selfieglowcam@gmail.com)
-
-## Legal
-
-- [Terms of Service](terms.html)
-- [Privacy Policy](privacy.html)
-
-## Download
-
-[Download on the App Store](https://apps.apple.com/app/id6739154544)
-
-## Development
-
-This project uses:
-- HTML5 for landing page structure
-- CSS3 for styling and animations
-- JavaScript for language switching functionality
-- Supports multiple languages (EN, ES, FR, ZH, JA, KO, AR)
-
-## License
-
-This application is subject to Apple's standard End User License Agreement (EULA).
+[Contact support](mailto:selfieglowcam@gmail.com) · [Terms of Service](terms.html) · [Privacy Policy](privacy.html) · [Apple standard EULA](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)

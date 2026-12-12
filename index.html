@@ -1,104 +1,63 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SelfieGlowCam: Ring Light</title>
-    <link rel="icon" type="image/png" href="icon.png">
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SelfieGlow: Ring Light Camera for iPhone and iPad</title>
+  <meta name="description" content="Turn your screen into a ring light. Choose white, warm or cool light and save photos for free. No ads. Try the three lights and learn how to take a low-light selfie.">
+  <link rel="canonical" href="https://lemon-tea-ai.github.io/selfieglowcam/">
+  <link rel="icon" href="icon.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-    <div class="container">
-        <h1><img src="icon.png" alt="SelfieGlowCam Icon" class="app-icon">SelfieGlowCam: Ring Light</h1>
-        
-        <div class="hero">
-            <h2>Snap 4K Beauty Camera</h2>
-            <p class="tagline">Transform your selfies with studio-quality lighting and professional effects! SelfieGlowCam brings you the perfect combination of fill light technology and advanced beauty features.</p>
-        </div>
-
-        <div class="demo-section">
-            <div class="demo-preview">
-                <img src="preview_summary.png" alt="SelfieGlowCam Preview" class="preview-image">
-                <p>Professional lighting and beauty effects for stunning selfies</p>
-            </div>
-        </div>
-
-        <div class="cta">
-            <a href="https://apps.apple.com/app/id6739154544" class="app-store-button">
-                <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83&amp;releaseDate=1701216000" alt="Download on the App Store" style="border-radius: 13px; width: 250px;">
-            </a>
-        </div>
-
-        <div class="features">
-            <h3>Key Features</h3>
-            <ul>
-                <li>📸 Professional Ring Light System with Color Presets</li>
-                <li>✨ 4K Ultra HD Camera Support</li>
-                <li>🎨 Real-time Skin Smoothing Technology</li>
-                <li>🎥 Snappy Capture Modes (Photo/Video/Boomerang)</li>
-                <li>🔄 Screen Brightness Control</li>
-                <li>⚡️ Double-tap to Switch Cameras</li>
-                <li>📱 Instant Photo Library Access</li>
-            </ul>
-        </div>
-
-        <div class="light-presets">
-            <h3>Professional Lighting Presets</h3>
-            <ul>
-                <li>Pure White</li>
-                <li>Warm Cream</li>
-                <li>Ice Blue</li>
-                <li>Rose Pink</li>
-                <li>Magic Purple</li>
-                <li>Sunset Orange</li>
-                <li>Crystal Blue</li>
-                <li>Artic Sky</li>
-                <li>Neon Pink</li>
-                <li>Electric Purple</li>
-                <li>Candy Red</li>
-                <li>Summer Orange</li>
-                <li>Lime Punch</li>
-                <li>Ocean Glow</li>
-                <li>Royal Indigo</li>
-            </ul>
-        </div>
-
-        <div class="capture-modes">
-            <h3>Capture Modes</h3>
-            <ul>
-                <li>Photo Mode: Perfect for stunning selfies</li>
-                <li>Video Mode: Record beautiful moments</li>
-                <li>Boomerang Mode: Create fun, looping clips</li>
-            </ul>
-        </div>
-
-        <div class="perfect-for">
-            <h3>Perfect for</h3>
-            <ul>
-                <li>Social Media Content</li>
-                <li>Professional Portraits</li>
-                <li>Video Calls</li>
-                <li>Beauty Shots</li>
-                <li>Personal Photography</li>
-            </ul>
-        </div>
-
-        <div class="pricing">
-            <p>100% free to use with light ads</p>
-            <p>Remove ads and show your love for just $0.99</p>
-            <p class="note">Note: This app requires camera permissions to function.</p>
-        </div>
-
-        <div class="feedback">
-            <p>Have feedback? We'd love to hear from you!</p>
-            <a href="mailto:selfieglowcam@gmail.com" class="feedback-link">selfieglowcam@gmail.com</a>
-        </div>
-
-        <nav class="legal-nav">
-            <a href="terms.html">Terms of Service</a>
-            <span class="legal-nav-separator">•</span>
-            <a href="privacy.html">Privacy Policy</a>
-        </nav>
-    </div>
+<body class="home">
+  <header class="mast">
+    <a class="brand" href="./"><img src="icon.png" alt="" width="44" height="44">SelfieGlow</a>
+    <nav aria-label="Main"><a href="low-light.html">Low-light guide</a><a href="#support">Support</a></nav>
+  </header>
+  <main>
+    <section class="stage" aria-labelledby="heading">
+      <div>
+        <h1 id="heading">Turn your screen into a ring light.</h1>
+        <p class="lead">Choose white, warm or cool light and save photos for free. No ads.</p>
+        <a class="download" href="https://apps.apple.com/app/id6739154544">Download free on the App Store <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="lamp">
+        <div class="ring" aria-hidden="true"></div>
+        <fieldset>
+          <legend>Try a light on this page</legend>
+          <div class="lights">
+            <label><input type="radio" name="light" value="white"><span>Pure White</span></label>
+            <label><input type="radio" name="light" value="warm" checked><span>Warm Cream</span></label>
+            <label><input type="radio" name="light" value="cool"><span>Ice Blue</span></label>
+          </div>
+        </fieldset>
+      </div>
+    </section>
+    <section class="line">
+      <h2>In a dim room?</h2>
+      <div>
+        <p>Hold your phone a little closer and start with Pure White. Keep the camera preview small so more of the screen lights your face.</p>
+        <a href="low-light.html">How to light a selfie with your iPhone <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+    <section class="line">
+      <h2>Free with SelfieGlow</h2>
+      <div>
+        <p>Use all three lights, adjust the brightness and save selfies to Photos. For a little movement, switch to Boomerang and record one second. The clip loops forward and backward.</p>
+        <p>SelfieGlow processes photos and videos on your device.</p>
+      </div>
+    </section>
+    <section class="line">
+      <h2>Optional Pro tools</h2>
+      <div>
+        <p>A one-time purchase unlocks 12 more lights, custom colors, skin smoothing, 4K video on supported devices and two- or three-second Boomerang recordings. See your local price in the app.</p>
+        <p>Already bought Lifetime Access? Your purchase still unlocks Pro. If needed, tap <strong>Restore</strong> on the Pro screen.</p>
+      </div>
+    </section>
+  </main>
+  <footer id="support">
+    <a href="mailto:selfieglowcam@gmail.com">selfieglowcam@gmail.com</a>
+    <nav aria-label="Legal"><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a></nav>
+  </footer>
 </body>
-</html> 
+</html>
