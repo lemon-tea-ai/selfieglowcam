@@ -38,6 +38,22 @@
     @media (max-width: 22rem) {
       .lesson .download { font-size: .9375rem; padding-inline: .5rem }
     }
+    .lesson .watch-how { display: flex; width: fit-content; min-height: 44px; align-items: center; gap: .45rem; margin-top: .55rem; font-size: 1rem }
+    .choose-light { display: grid; grid-template-columns: 1fr minmax(12rem, 36%); align-items: center; gap: 1.6rem; margin-top: 1.5rem }
+    .choose-light dl, .choose-light dt:first-child { margin-top: 0 }
+    .choose-light dt { font-weight: 700 }
+    .choose-light dd { margin: .15rem 0 0 }
+    .choose-light dt::before { display: inline-block; content: ""; background: #fff; border: 1px solid #0003; width: .86em; height: .86em; border-radius: 50%; vertical-align: -.05em; margin-right: .48em }
+    .choose-light dt:nth-of-type(2)::before { background: #ffefe0 }
+    .choose-light dt:nth-of-type(3)::before { background: #e0edff }
+    .choose-light figure { margin: 0; width: min(100%, 16rem); justify-self: center; scroll-margin-top: 1rem }
+    .choose-light video { display: block; width: 100%; height: auto; aspect-ratio: 9/16; border-radius: .9rem; background: #171221 }
+    .choose-light figcaption { font-size: .94rem; line-height: 1.5; padding-top: .5rem; color: #46434b }
+    .choose-light :focus-visible, .lesson .watch-how:focus-visible { outline: 3px solid #74448a; outline-offset: 5px }
+    @media (max-width: 39rem) {
+      .choose-light { grid-template-columns: 1fr; margin-top: 1rem; gap: 1.25rem }
+      .choose-light figure { width: min(100%, 17rem) }
+    }
   </style>
   <link rel="alternate" hreflang="en" href="https://lemon-tea-ai.github.io/selfieglowcam/low-light.html">
   <link rel="alternate" hreflang="zh-Hans" href="https://lemon-tea-ai.github.io/selfieglowcam/low-light-zh.html">
@@ -68,6 +84,7 @@
             Get SelfieGlow on the App Store
             <svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16 16 4M5 4h11v11"/></svg>
           </a>
+          <a class="watch-how" href="#choose-a-light"><span aria-hidden="true">▶</span> Watch the 15-second demo</a>
         </div>
         <a class="chart" href="iphone-selfie-light.png">
           <img src="iphone-selfie-light.png" width="1000" height="1500" fetchpriority="high" alt="Open the full-size lighting chart. In SelfieGlow, tap a full-screen preview once to bring back the light. Start with Pure White. Try Warm Cream if the preview looks too blue or Ice Blue if it looks too orange.">
@@ -80,11 +97,21 @@
         <p>Want the window in the shot? <a href="backlit-selfie-iphone.html">Try two setups for a backlit selfie</a>.</p>
         <h2>2. Choose a free light</h2>
         <p>In the full camera, tap the light name to open the controls or swipe across the lit area to switch colors. Keep your phone in the same place as you compare them.</p>
-        <dl>
-          <dt>Pure White</dt><dd>Start here to see how much light the room gives you.</dd>
-          <dt>Warm Cream</dt><dd>Try this if overhead lights make the preview look too blue.</dd>
-          <dt>Ice Blue</dt><dd>Try this if a bedside lamp makes the preview look too orange.</dd>
-        </dl>
+        <div class="choose-light">
+          <dl>
+            <dt>Pure White</dt><dd>Start here to see how much light the room gives you.</dd>
+            <dt>Warm Cream</dt><dd>Try this if overhead lights make the preview look too blue.</dd>
+            <dt>Ice Blue</dt><dd>Try this if a bedside lamp makes the preview look too orange.</dd>
+          </dl>
+          <figure id="choose-a-light" tabindex="-1" aria-labelledby="demo-title">
+            <video controls playsinline preload="none" width="1080" height="1920" aria-label="Choose a selfie light and take a free photo" aria-describedby="demo-title" poster="three-lights.png">
+              <source src="three-lights.mp4" type="video/mp4">
+              <track kind="captions" label="English" srclang="en" src="three-lights.vtt">
+              <a href="three-lights.mp4">Open the video</a>
+            </video>
+            <figcaption id="demo-title">Three free lights in SelfieGlow. This silent demo shows the controls with a camera placeholder.</figcaption>
+          </figure>
+        </div>
         <h2>3. Adjust the brightness</h2>
         <p>Use the brightness slider to find a comfortable level. If your forehead or cheeks lose detail, lower the brightness or move the phone farther away.</p>
         <p>Seeing glare on your glasses? Lift the phone slightly and tilt it down until the reflections move away from your eyes.</p>
